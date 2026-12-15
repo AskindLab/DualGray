@@ -10,7 +10,7 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 
 **DualGray is a per-monitor grayscale and color inversion tool for Windows.** Read scanned PDF pages and images on a second monitor with a dark gray background and light gray text. Keep the primary screen in color. Invert colors and soften contrast across desktop apps, even without a built-in dark mode. Manual control only. No OCR, file conversion or cloud service.
 
-[English guide](docs/EN.md) · [命令行与错误处理](docs/CLI.md) · [设计决策](docs/Design.md) · [代理协作说明](AGENTS.md)
+[English guide](docs/EN.md) · [命令行与错误处理](docs/CLI.md) · [设计决策](docs/Design.md) · [代理协作说明](https://github.com/AskindLab/DualGray/blob/main/AGENTS.md) · [实验日志 · AI 能找到它吗？](experiments/001/README.md)
 
 | 你想做什么 | 适用范围 |
 | --- | --- |
@@ -19,18 +19,15 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 | 只修改一个窗口、自动感光或导出反色 PDF | 不支持。原文件保持不变 |
 | 只有核显、AMD 显卡或屏幕由非 NVIDIA GPU 驱动 | 不适合当前版本。即使电脑有 NVIDIA 独显也请先检查屏幕连接 |
 
-**v1.1 命令行**　先启动同目录的 DualGray.exe。下面的 PowerShell 示例只改变副屏，退出阅读时恢复副屏之前的模式。若要保留阅读模式，先不执行最后一行。
+**只想把副屏变成深灰底、浅灰字？** 打开面板，在「副屏」一行依次点亮「黑白」「反色」「柔和」。切换 PDF 阅读器和看图软件，检查主屏的彩色图纸是否保持原色。若有多块副屏，面板会同时调整所有副屏。
+
+**v1.1 命令行**　先启动同目录的 DualGray.exe。下面的 PowerShell 命令只检查状态，不切换滤镜。
 
 ~~~powershell
-$state = .\DualGrayCtl.exe diagnose --json | ConvertFrom-Json
-$screen = $state.displays | Where-Object display -eq 'secondary'
-if (!$state.ok -or !$screen.mode -or $screen.error) { throw 'Check display support' }
-$previous = $screen.mode
-.\DualGrayCtl.exe set --display secondary --mode reading
-.\DualGrayCtl.exe status
-# 阅读结束后再运行
-.\DualGrayCtl.exe set --display secondary --mode $previous
+.\DualGrayCtl.exe diagnose --json
 ~~~
+
+确认只有一块副屏、放大镜初始化成功且目标屏幕没有报错，再使用[副屏阅读与恢复示例](docs/CLI.md)。阅读结束时要恢复之前的模式。重置到彩色会清除之前的滤镜组合。
 
 ## 实际效果
 
@@ -66,9 +63,10 @@ $previous = $screen.mode
 </details>
 
 以上是 Windows 桌面实测截图。示例使用原创 PDF 渲染页和 PNG 笔记，展示的是屏幕滤镜效果。显卡端的数字振动通常不会写入截图，因此使用黑白素材演示。
+
 ## 快速使用
 
-1. 从 [Releases](https://github.com/AskindLab/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。升级前请从旧版托盘菜单恢复彩色并退出，保留原有设置文件。
+1. 从 [Releases](https://github.com/AskindLab/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。可用 PowerShell 的 `Get-FileHash .\DualGray-win-x64.zip -Algorithm SHA256` 对照该版本发布页上的校验值。升级前请从旧版托盘菜单恢复彩色并退出，保留原有设置文件。
 2. 按快捷键或左击托盘图标，分别选择主屏和副屏的滤镜。再次按快捷键或按 Esc 收起。
 3. 选择「全部还原」关闭所有效果。要退出，右击托盘图标，选择「恢复彩色并退出」。
 
@@ -96,6 +94,3 @@ $previous = $screen.mode
 开发时参考了 [NVidiaHotkeys](https://github.com/KovaaK/NVidiaHotkeys) 和 [NvidiaColorProfiles](https://github.com/ProfeLvL99/NvidiaColorProfiles) 的功能与 NVAPI 调用方式。项目为独立实现，未附带 NVIDIA 驱动或第三方程序。
 
 [MIT License](LICENSE)
-
-
-

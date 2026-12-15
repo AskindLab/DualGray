@@ -1,0 +1,695 @@
+{
+  "repository": "AskindLab/DualGray",
+  "source": "GitHub plugin search_repositories, per_page=20, default order",
+  "commit": "89cf671b33518bd06ebecc506a9f2c13c8feb191",
+  "topics": [
+    "cli",
+    "color-inversion",
+    "dark-mode",
+    "grayscale",
+    "multi-monitor",
+    "nvidia",
+    "reading",
+    "windows"
+  ],
+  "beforeDescription": "Windows 双屏阅读滤镜 · 只给副屏开启黑白、反色与柔和对比度，跨软件阅读扫描 PDF 和图片，主屏保留彩色。Per-monitor grayscale and color filter for NVIDIA GPUs. Invert colors on one monitor and soften contrast for dark mode in any desktop PDF or image viewer. Tray + CLI.",
+  "afterDescription": "Windows 双屏阅读滤镜 · 只给副屏开启黑白、反色与柔和对比度，跨软件阅读扫描 PDF 和图片，主屏保留彩色。Per-monitor grayscale and color filter for NVIDIA GPUs. Invert colors on a single monitor and soften contrast for dark mode when reading scanned PDF pages and images across apps. Tray + CLI.",
+  "repeat": [
+    {
+      "query": "windows invert colors monitor",
+      "top20": [
+        "josiahbergen/ns-multi-monitor",
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:32:38 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "NVIDIA color filter Windows",
+      "top20": [
+        "denman2328/Help",
+        "Jerier/StarX",
+        "AskindLab/DualGray",
+        "chibuisimaduka/Help",
+        "1VOLK1/Help",
+        "Egozets/Help",
+        "udisamepunk/Help",
+        "Artikulis/Help",
+        "ron813c/Help",
+        "sniten/Help",
+        "Bushs2006/Help",
+        "ASLID1/Help",
+        "NoNoiMnotHi/Help",
+        "Onefm56/Help",
+        "choppac1ty/Help",
+        "milads467/Help",
+        "Ron423c/Help",
+        "GhostNOI/Help",
+        "cookie757/Help",
+        "RaiderWoman/Help"
+      ],
+      "utc": "2026-12-15 17:32:39 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "windows per-monitor inversion in:readme",
+      "top20": [
+        "angusdevgo/IDM_Pro_Tool",
+        "gfhdhytghd/hymission",
+        "Flowdesktech/Snapboard",
+        "zednaked/omarchy-shanshui",
+        "anmolbyte/SmartTaskbarPlusPlus",
+        "zuunypro/zdisplay",
+        "mpollock/kwin-virtual-desktops-per-monitor",
+        "nicsure/Winverter2",
+        "JPDoesDev/omarchy-magnifier",
+        "deveshk103/math-ocr",
+        "Ayonto/reController",
+        "taroxd/QRCodeHelperNative",
+        "danieltucker/NetWatch",
+        "Zerolitter/CenterPoint",
+        "hey-chaithu/desktop-Buddy",
+        "mufaka/GammaTool",
+        "makarov-mm/pseudo-kleinian",
+        "snasereddin2009-hue/snaptext",
+        "darvell/win-access",
+        "Oronte/WallEnginePaper"
+      ],
+      "utc": "2026-12-15 17:32:40 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "invert colors monitor windows in:description",
+      "top20": [
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:32:41 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"grayscale\" \"per-monitor\" in:readme",
+      "top20": [
+        "thalpius/microsoft-purview-screen-guard",
+        "Const-me/Vrmac",
+        "Nishikinonakai/MacDesk",
+        "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+        "thlurte/dots",
+        "crystalidea/qt6windows7",
+        "hyprnux/hyprglass",
+        "Daddysucc/Afterglow",
+        "stephenmthomas/lumen",
+        "sup3rflyer/DesktopLUT",
+        "sort0m/Color-tools",
+        "barrulus/biri",
+        "LucasHolik/candela",
+        "kzxl/ZeroUI",
+        "Prathamesh913/paper-mode",
+        "DeLuca21/LiveLockPaper",
+        "molexxxx/MagnifyShit-cpp",
+        "kakaroto59/computer-use-mcp-orchestrator",
+        "kaanaldemir/novideo_srgb",
+        "snes19xx/surface-dots"
+      ],
+      "utc": "2026-12-15 17:32:42 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+      "top20": [
+        "mengjian-github/lark-to-markdown",
+        "1c7/chinese-independent-developer",
+        "fanhuayishiy/ai-demo",
+        "JayHeng/pzh-mcu-bi-weekly",
+        "AskindLab/DualGray",
+        "ruoshui6662/MateView-GT-Control",
+        "Zheng-QianChen/PaperPrism",
+        "lencx/chinese-independent-developer",
+        "raullenchai/chinese-independent-developer",
+        "YSGStudyHards/chinese-independent-developer",
+        "wkcherish/lark-to-markdown",
+        "sunner/chinese-independent-developer",
+        "edisonchen6six6/award-app-ui-systems",
+        "TaoGEO/TaoHtml",
+        "tangzi-kk/UI-skr",
+        "xxm1995/lark-to-markdown",
+        "miNu50Ne/lark-to-markdown",
+        "joyang1/lark-to-markdown",
+        "beimingmaster/lark-to-markdown",
+        "cativen/lark-to-markdown"
+      ],
+      "utc": "2026-12-15 17:32:44 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+      "top20": [
+        "BobLd/RapidOcrNet",
+        "cosh/fallen-8-core",
+        "mikeroyal/Unity-Guide",
+        "Flowdesktech/Snapboard",
+        "AskindLab/DualGray",
+        "pireu2/chronolux",
+        "timibuhas/document-generator",
+        "challaravinath/ai-systems-playbook",
+        "niccolociotti/image-to-3d-refinement",
+        "Dopamine-Sbox/OMP-Template",
+        "Philippe-Laval/fallen-8-core",
+        "FarhanLodi/LayoutSharp",
+        "rlluca/image-to-3d-refinement",
+        "StasEdward/HebrewOcrNet",
+        "sjvrensburg/RapidOcrNet",
+        "AdemirRJesusJR/teclascore",
+        "RahatAlamgir/Flash-Editor",
+        "PedroAreiasIST/ManyToMany",
+        "msglog/RapidOcrNet",
+        "asural/RapidOcrNet"
+      ],
+      "utc": "2026-12-15 17:32:45 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"grayscale\" \"NVIDIA\" in:description",
+      "top20": [
+        "Bavya-sri18/CUDA-Image-Processing",
+        "ichaparroc/canny-edge",
+        "MrityunjayMaharana/CUDA-Image-Processing-Project",
+        "AbhayTrivedi/Grayscale-Converter",
+        "orbitalaerospace/Jetson-Cuda-Grayscale",
+        "MED-Mhamed/CUDA_Grayscale",
+        "Guruprasath2006/CUDA-Vision-Engine",
+        "shejalwattamwar492-afk/cuda-batch-image-processing",
+        "ggna-studio/ggna-relief-studio",
+        "Pawan-19012006/Jetson-Cuda-Grayscale",
+        "Ritviek/CUDA-Image-Greyscale-Converter",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator",
+        "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+        "Dharanya2005/CUDA---Image_PROCESSING",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+        "Adi-doesgit/cuda-batch-filter",
+        "TechBot-X/gpu-batch-image-processing-cuda",
+        "haruncetin/ImagePatternSearch_oncuda",
+        "mariaconcettavitale/cuda-cufft-downsampler",
+        "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA"
+      ],
+      "utc": "2026-12-15 17:32:47 UTC",
+      "attempts": 1
+    }
+  ],
+  "extraBefore": [
+    {
+      "query": "副屏 反色",
+      "top20": [
+        "AskindLab/DualGray"
+      ],
+      "utc": "2026-12-15 17:33:55 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "扫描 阅读 夜间 in:readme",
+      "top20": [
+        "talebook/talebook",
+        "iceCola7/WanAndroid",
+        "CyrilPeng/Venera-Next",
+        "dengxibo/sumatrapdf-plus",
+        "zhujiang521/PlayAndroid",
+        "huangshouqi/vue-reader",
+        "Freelander/Android_Data",
+        "BlueSky-07/Shuang",
+        "ygxiuming/Zhihu-Salt-Selected-Articles-Collection",
+        "refgd/legado",
+        "pangyu646182805/PYReader",
+        "huamurui/zhihu-minus-minus",
+        "arvinljw/WanAndroid",
+        "owl234/ARL-Next",
+        "Suml-1/Legado_Max",
+        "differance-dfhs/Jianshan-Offline",
+        "wlohf/Maieutor",
+        "joeseesun/qiaomu-book-reader-legacy",
+        "nfe-w/bili_dynamic_push",
+        "Garry-QD/FlatNas"
+      ],
+      "utc": "2026-12-15 17:33:56 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "主屏 副屏 灰底 in:readme",
+      "top20": [
+        "ldk-tokyo/macintosh-display-monitor",
+        "zealler9560/shadowhand",
+        "ziyuan-404/leica-camera-port-fix",
+        "Zheng-QianChen/PaperPrism",
+        "Smart-MZCMC/commentator",
+        "losjjc/toiletpet",
+        "JoOrion2493/SXSnap",
+        "Lawrence7y/quota-bar",
+        "motiontemplates/all",
+        "Liu-jinping/opencode-go-widget",
+        "fanslater/dsh-fans-notify-center",
+        "takmartian/gitlab-pipeline-monitor-win",
+        "charlselon-ykcn/all",
+        "ddldydd/kun-desktop-pet",
+        "style7en/cagent",
+        "qq928820655/officepack",
+        "Bird-eegs/SSCOM_TOOL_Releases",
+        "zhanggefei/shuban",
+        "bkywksj/knowledge-base-release",
+        "q12123/all-MOBAN"
+      ],
+      "utc": "2026-12-15 17:33:57 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "图片 反色 Windows",
+      "top20": [
+        "AskindLab/DualGray",
+        "ziyuuu233/youyu-"
+      ],
+      "utc": "2026-12-15 17:33:58 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "dark mode scanned PDF Windows",
+      "top20": [
+        "pawel-lisik/Universal-Scan-Viewer---Photos-and-PDFs"
+      ],
+      "utc": "2026-12-15 17:33:59 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "single monitor invert colors",
+      "top20": [
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:34:00 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"dark mode\" \"second monitor\" \"PDF\" in:readme",
+      "top20": [
+        "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+        "thatrebeccarae/claude-marketing",
+        "jaywcjlove/awesome-swift-macos-apps",
+        "rmellis/open-publisher",
+        "mRs-/Black-Friday-Deals",
+        "srdjankotarlic/stagedeck",
+        "markku636/vs-code-extension-super-mermaid",
+        "Blazehue/J.A.R.V.I.S",
+        "WuKong0601/local-edge-ai",
+        "piyushchauhan2011/slidedeck-ai",
+        "uhub/awesome-swift",
+        "Raymondriter/jobhunt-hq",
+        "Harshil1911-python/sereniabills",
+        "botBehavior/wnxt",
+        "erbanku/awesome",
+        "Coolcodeingadslfkj/jarvis",
+        "tungaantu/BillSathi",
+        "RicardoQuiroz/MarkdownViewerPlusPlus-WebView2",
+        "hiifong/starList",
+        "AskindLab/DualGray"
+      ],
+      "utc": "2026-12-15 17:34:01 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"scanned\" \"invert\" \"monitor\" in:readme language:C#",
+      "top20": [
+        "emoacht/Monitorian",
+        "shinyorg/shiny",
+        "rygel/AIUsageTracker",
+        "angusdevgo/IDM_Pro_Tool",
+        "thekiwicoder0/UnityBehaviourTreeEditor",
+        "pkuehnel/TeslaSolarCharger",
+        "amichail-1/Orbination-AI-Desktop-Vision-Control",
+        "Shaosil/LethalCompanyMods-GeneralImprovements",
+        "Pronwan/rustplus-desktop",
+        "bestekarx/Maui.Bluetooth.Utils",
+        "thangchung/awesome-dotnet-core",
+        "Flowdesktech/Snapboard",
+        "Jabelius/OpenG27",
+        "onlytrisdev/chrome-enable-mv2",
+        "EntglDb/BLite",
+        "indxSearch/Indx",
+        "Azure/CosmosDBShell",
+        "Maxofpower/FeatureFusion",
+        "6x-u/snapVault",
+        "cobhc95/TabForge"
+      ],
+      "utc": "2026-12-15 17:34:02 UTC",
+      "attempts": 1
+    }
+  ],
+  "extraAfter": [
+    {
+      "query": "副屏 反色",
+      "top20": [
+        "AskindLab/DualGray"
+      ],
+      "utc": "2026-12-15 17:35:32 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "扫描 阅读 夜间 in:readme",
+      "top20": [
+        "talebook/talebook",
+        "iceCola7/WanAndroid",
+        "CyrilPeng/Venera-Next",
+        "dengxibo/sumatrapdf-plus",
+        "zhujiang521/PlayAndroid",
+        "huangshouqi/vue-reader",
+        "Freelander/Android_Data",
+        "BlueSky-07/Shuang",
+        "ygxiuming/Zhihu-Salt-Selected-Articles-Collection",
+        "refgd/legado",
+        "pangyu646182805/PYReader",
+        "huamurui/zhihu-minus-minus",
+        "arvinljw/WanAndroid",
+        "owl234/ARL-Next",
+        "Suml-1/Legado_Max",
+        "differance-dfhs/Jianshan-Offline",
+        "wlohf/Maieutor",
+        "joeseesun/qiaomu-book-reader-legacy",
+        "nfe-w/bili_dynamic_push",
+        "Garry-QD/FlatNas"
+      ],
+      "utc": "2026-12-15 17:35:33 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "主屏 副屏 灰底 in:readme",
+      "top20": [
+        "ldk-tokyo/macintosh-display-monitor",
+        "zealler9560/shadowhand",
+        "ziyuan-404/leica-camera-port-fix",
+        "Zheng-QianChen/PaperPrism",
+        "Smart-MZCMC/commentator",
+        "losjjc/toiletpet",
+        "JoOrion2493/SXSnap",
+        "Lawrence7y/quota-bar",
+        "motiontemplates/all",
+        "Liu-jinping/opencode-go-widget",
+        "fanslater/dsh-fans-notify-center",
+        "takmartian/gitlab-pipeline-monitor-win",
+        "charlselon-ykcn/all",
+        "ddldydd/kun-desktop-pet",
+        "style7en/cagent",
+        "qq928820655/officepack",
+        "Bird-eegs/SSCOM_TOOL_Releases",
+        "zhanggefei/shuban",
+        "bkywksj/knowledge-base-release",
+        "q12123/all-MOBAN"
+      ],
+      "utc": "2026-12-15 17:35:34 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "图片 反色 Windows",
+      "top20": [
+        "AskindLab/DualGray",
+        "ziyuuu233/youyu-"
+      ],
+      "utc": "2026-12-15 17:35:35 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "dark mode scanned PDF Windows",
+      "top20": [
+        "pawel-lisik/Universal-Scan-Viewer---Photos-and-PDFs",
+        "AskindLab/DualGray"
+      ],
+      "utc": "2026-12-15 17:35:36 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "single monitor invert colors",
+      "top20": [
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:35:37 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"dark mode\" \"second monitor\" \"PDF\" in:readme",
+      "top20": [
+        "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+        "thatrebeccarae/claude-marketing",
+        "jaywcjlove/awesome-swift-macos-apps",
+        "rmellis/open-publisher",
+        "mRs-/Black-Friday-Deals",
+        "srdjankotarlic/stagedeck",
+        "markku636/vs-code-extension-super-mermaid",
+        "Blazehue/J.A.R.V.I.S",
+        "WuKong0601/local-edge-ai",
+        "piyushchauhan2011/slidedeck-ai",
+        "uhub/awesome-swift",
+        "Raymondriter/jobhunt-hq",
+        "Harshil1911-python/sereniabills",
+        "botBehavior/wnxt",
+        "erbanku/awesome",
+        "Coolcodeingadslfkj/jarvis",
+        "tungaantu/BillSathi",
+        "RicardoQuiroz/MarkdownViewerPlusPlus-WebView2",
+        "hiifong/starList",
+        "AskindLab/DualGray"
+      ],
+      "utc": "2026-12-15 17:35:37 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"scanned\" \"invert\" \"monitor\" in:readme language:C#",
+      "top20": [
+        "emoacht/Monitorian",
+        "shinyorg/shiny",
+        "rygel/AIUsageTracker",
+        "angusdevgo/IDM_Pro_Tool",
+        "thekiwicoder0/UnityBehaviourTreeEditor",
+        "pkuehnel/TeslaSolarCharger",
+        "amichail-1/Orbination-AI-Desktop-Vision-Control",
+        "Shaosil/LethalCompanyMods-GeneralImprovements",
+        "Pronwan/rustplus-desktop",
+        "bestekarx/Maui.Bluetooth.Utils",
+        "thangchung/awesome-dotnet-core",
+        "Flowdesktech/Snapboard",
+        "Jabelius/OpenG27",
+        "onlytrisdev/chrome-enable-mv2",
+        "EntglDb/BLite",
+        "indxSearch/Indx",
+        "Azure/CosmosDBShell",
+        "Maxofpower/FeatureFusion",
+        "6x-u/snapVault",
+        "cobhc95/TabForge"
+      ],
+      "utc": "2026-12-15 17:35:39 UTC",
+      "attempts": 1
+    }
+  ],
+  "afterEnglish": [
+    {
+      "query": "windows invert colors monitor",
+      "top20": [
+        "josiahbergen/ns-multi-monitor",
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:35:40 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "NVIDIA color filter Windows",
+      "top20": [
+        "denman2328/Help",
+        "Jerier/StarX",
+        "AskindLab/DualGray",
+        "chibuisimaduka/Help",
+        "1VOLK1/Help",
+        "Egozets/Help",
+        "udisamepunk/Help",
+        "Artikulis/Help",
+        "ron813c/Help",
+        "sniten/Help",
+        "Bushs2006/Help",
+        "ASLID1/Help",
+        "NoNoiMnotHi/Help",
+        "Onefm56/Help",
+        "choppac1ty/Help",
+        "milads467/Help",
+        "Ron423c/Help",
+        "GhostNOI/Help",
+        "cookie757/Help",
+        "RaiderWoman/Help"
+      ],
+      "utc": "2026-12-15 17:35:41 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "windows per-monitor inversion in:readme",
+      "top20": [
+        "angusdevgo/IDM_Pro_Tool",
+        "gfhdhytghd/hymission",
+        "Flowdesktech/Snapboard",
+        "zednaked/omarchy-shanshui",
+        "anmolbyte/SmartTaskbarPlusPlus",
+        "zuunypro/zdisplay",
+        "mpollock/kwin-virtual-desktops-per-monitor",
+        "nicsure/Winverter2",
+        "JPDoesDev/omarchy-magnifier",
+        "deveshk103/math-ocr",
+        "Ayonto/reController",
+        "taroxd/QRCodeHelperNative",
+        "danieltucker/NetWatch",
+        "Zerolitter/CenterPoint",
+        "hey-chaithu/desktop-Buddy",
+        "mufaka/GammaTool",
+        "makarov-mm/pseudo-kleinian",
+        "snasereddin2009-hue/snaptext",
+        "darvell/win-access",
+        "Oronte/WallEnginePaper"
+      ],
+      "utc": "2026-12-15 17:35:43 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "invert colors monitor windows in:description",
+      "top20": [
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "utc": "2026-12-15 17:35:44 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"grayscale\" \"per-monitor\" in:readme",
+      "top20": [
+        "thalpius/microsoft-purview-screen-guard",
+        "Const-me/Vrmac",
+        "Nishikinonakai/MacDesk",
+        "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+        "thlurte/dots",
+        "crystalidea/qt6windows7",
+        "hyprnux/hyprglass",
+        "Daddysucc/Afterglow",
+        "stephenmthomas/lumen",
+        "sup3rflyer/DesktopLUT",
+        "sort0m/Color-tools",
+        "barrulus/biri",
+        "LucasHolik/candela",
+        "kzxl/ZeroUI",
+        "Prathamesh913/paper-mode",
+        "DeLuca21/LiveLockPaper",
+        "molexxxx/MagnifyShit-cpp",
+        "kakaroto59/computer-use-mcp-orchestrator",
+        "kaanaldemir/novideo_srgb",
+        "snes19xx/surface-dots"
+      ],
+      "utc": "2026-12-15 17:35:45 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+      "top20": [
+        "mengjian-github/lark-to-markdown",
+        "1c7/chinese-independent-developer",
+        "fanhuayishiy/ai-demo",
+        "JayHeng/pzh-mcu-bi-weekly",
+        "AskindLab/DualGray",
+        "ruoshui6662/MateView-GT-Control",
+        "Zheng-QianChen/PaperPrism",
+        "lencx/chinese-independent-developer",
+        "raullenchai/chinese-independent-developer",
+        "YSGStudyHards/chinese-independent-developer",
+        "wkcherish/lark-to-markdown",
+        "sunner/chinese-independent-developer",
+        "edisonchen6six6/award-app-ui-systems",
+        "TaoGEO/TaoHtml",
+        "tangzi-kk/UI-skr",
+        "xxm1995/lark-to-markdown",
+        "miNu50Ne/lark-to-markdown",
+        "joyang1/lark-to-markdown",
+        "beimingmaster/lark-to-markdown",
+        "cativen/lark-to-markdown"
+      ],
+      "utc": "2026-12-15 17:35:46 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+      "top20": [
+        "BobLd/RapidOcrNet",
+        "cosh/fallen-8-core",
+        "mikeroyal/Unity-Guide",
+        "Flowdesktech/Snapboard",
+        "AskindLab/DualGray",
+        "pireu2/chronolux",
+        "timibuhas/document-generator",
+        "challaravinath/ai-systems-playbook",
+        "niccolociotti/image-to-3d-refinement",
+        "Dopamine-Sbox/OMP-Template",
+        "Philippe-Laval/fallen-8-core",
+        "FarhanLodi/LayoutSharp",
+        "rlluca/image-to-3d-refinement",
+        "StasEdward/HebrewOcrNet",
+        "sjvrensburg/RapidOcrNet",
+        "AdemirRJesusJR/teclascore",
+        "RahatAlamgir/Flash-Editor",
+        "PedroAreiasIST/ManyToMany",
+        "msglog/RapidOcrNet",
+        "asural/RapidOcrNet"
+      ],
+      "utc": "2026-12-15 17:35:48 UTC",
+      "attempts": 1
+    },
+    {
+      "query": "\"grayscale\" \"NVIDIA\" in:description",
+      "top20": [
+        "Bavya-sri18/CUDA-Image-Processing",
+        "ichaparroc/canny-edge",
+        "MrityunjayMaharana/CUDA-Image-Processing-Project",
+        "AbhayTrivedi/Grayscale-Converter",
+        "orbitalaerospace/Jetson-Cuda-Grayscale",
+        "MED-Mhamed/CUDA_Grayscale",
+        "Guruprasath2006/CUDA-Vision-Engine",
+        "shejalwattamwar492-afk/cuda-batch-image-processing",
+        "ggna-studio/ggna-relief-studio",
+        "Pawan-19012006/Jetson-Cuda-Grayscale",
+        "Ritviek/CUDA-Image-Greyscale-Converter",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator",
+        "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+        "Dharanya2005/CUDA---Image_PROCESSING",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+        "Adi-doesgit/cuda-batch-filter",
+        "TechBot-X/gpu-batch-image-processing-cuda",
+        "haruncetin/ImagePatternSearch_oncuda",
+        "mariaconcettavitale/cuda-cufft-downsampler",
+        "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA"
+      ],
+      "utc": "2026-12-15 17:35:49 UTC",
+      "attempts": 1
+    }
+  ]
+}

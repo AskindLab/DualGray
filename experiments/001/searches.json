@@ -1,0 +1,527 @@
+{
+  "date": "2026-12-15",
+  "repository": "AskindLab/DualGray",
+  "source": "GitHub plugin search_repositories, per_page=20, default order",
+  "before": [
+    {
+      "query": "windows invert colors monitor",
+      "top20": [
+        "josiahbergen/ns-multi-monitor",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ]
+    },
+    {
+      "query": "NVIDIA color filter Windows",
+      "top20": [
+        "denman2328/Help",
+        "Jerier/StarX",
+        "chibuisimaduka/Help",
+        "1VOLK1/Help",
+        "Egozets/Help",
+        "udisamepunk/Help",
+        "Artikulis/Help",
+        "ron813c/Help",
+        "sniten/Help",
+        "Bushs2006/Help",
+        "Onefm56/Help",
+        "choppac1ty/Help",
+        "milads467/Help",
+        "ASLID1/Help",
+        "NoNoiMnotHi/Help",
+        "Ron423c/Help",
+        "GhostNOI/Help",
+        "RaiderWoman/Help",
+        "cookie757/Help",
+        "Bijoushinh/Help"
+      ]
+    },
+    {
+      "query": "windows per-monitor inversion in:readme",
+      "top20": [
+        "angusdevgo/IDM_Pro_Tool",
+        "gfhdhytghd/hymission",
+        "Flowdesktech/Snapboard",
+        "zednaked/omarchy-shanshui",
+        "anmolbyte/SmartTaskbarPlusPlus",
+        "zuunypro/zdisplay",
+        "mpollock/kwin-virtual-desktops-per-monitor",
+        "nicsure/Winverter2",
+        "JPDoesDev/omarchy-magnifier",
+        "deveshk103/math-ocr",
+        "Ayonto/reController",
+        "taroxd/QRCodeHelperNative",
+        "danieltucker/NetWatch",
+        "Zerolitter/CenterPoint",
+        "hey-chaithu/desktop-Buddy",
+        "mufaka/GammaTool",
+        "makarov-mm/pseudo-kleinian",
+        "snasereddin2009-hue/snaptext",
+        "darvell/win-access",
+        "Oronte/WallEnginePaper"
+      ]
+    },
+    {
+      "query": "invert colors monitor windows in:description",
+      "top20": [
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"per-monitor\" in:readme",
+      "top20": [
+        "thalpius/microsoft-purview-screen-guard",
+        "Const-me/Vrmac",
+        "Nishikinonakai/MacDesk",
+        "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+        "thlurte/dots",
+        "crystalidea/qt6windows7",
+        "hyprnux/hyprglass",
+        "Daddysucc/Afterglow",
+        "stephenmthomas/lumen",
+        "sup3rflyer/DesktopLUT",
+        "sort0m/Color-tools",
+        "barrulus/biri",
+        "LucasHolik/candela",
+        "kzxl/ZeroUI",
+        "Prathamesh913/paper-mode",
+        "DeLuca21/LiveLockPaper",
+        "molexxxx/MagnifyShit-cpp",
+        "kakaroto59/computer-use-mcp-orchestrator",
+        "JohnXu22786/computer-control",
+        "kaanaldemir/novideo_srgb"
+      ]
+    },
+    {
+      "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+      "top20": [
+        "mengjian-github/lark-to-markdown",
+        "1c7/chinese-independent-developer",
+        "fanhuayishiy/ai-demo",
+        "AskindLab/DualGray",
+        "JayHeng/pzh-mcu-bi-weekly",
+        "ruoshui6662/MateView-GT-Control",
+        "Zheng-QianChen/PaperPrism",
+        "lencx/chinese-independent-developer",
+        "raullenchai/chinese-independent-developer",
+        "YSGStudyHards/chinese-independent-developer",
+        "wkcherish/lark-to-markdown",
+        "sunner/chinese-independent-developer",
+        "edisonchen6six6/award-app-ui-systems",
+        "TaoGEO/TaoHtml",
+        "tangzi-kk/UI-skr",
+        "lyhiving/lark-to-markdown",
+        "askfanxiaojun/lark-to-markdown",
+        "liansweb/lark-to-markdown",
+        "xinqiyang/lark-to-markdown",
+        "xxm1995/lark-to-markdown"
+      ]
+    },
+    {
+      "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+      "top20": [
+        "BobLd/RapidOcrNet",
+        "cosh/fallen-8-core",
+        "mikeroyal/Unity-Guide",
+        "Flowdesktech/Snapboard",
+        "pireu2/chronolux",
+        "timibuhas/document-generator",
+        "challaravinath/ai-systems-playbook",
+        "niccolociotti/image-to-3d-refinement",
+        "Dopamine-Sbox/OMP-Template",
+        "Philippe-Laval/fallen-8-core",
+        "FarhanLodi/LayoutSharp",
+        "rlluca/image-to-3d-refinement",
+        "StasEdward/HebrewOcrNet",
+        "sjvrensburg/RapidOcrNet",
+        "AdemirRJesusJR/teclascore",
+        "RahatAlamgir/Flash-Editor",
+        "msglog/RapidOcrNet",
+        "PedroAreiasIST/ManyToMany",
+        "russkyc-forked-repos/RapidOcrNet",
+        "asural/RapidOcrNet"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"NVIDIA\" in:description",
+      "top20": [
+        "Bavya-sri18/CUDA-Image-Processing",
+        "ichaparroc/canny-edge",
+        "MrityunjayMaharana/CUDA-Image-Processing-Project",
+        "AbhayTrivedi/Grayscale-Converter",
+        "orbitalaerospace/Jetson-Cuda-Grayscale",
+        "MED-Mhamed/CUDA_Grayscale",
+        "Guruprasath2006/CUDA-Vision-Engine",
+        "shejalwattamwar492-afk/cuda-batch-image-processing",
+        "ggna-studio/ggna-relief-studio",
+        "Pawan-19012006/Jetson-Cuda-Grayscale",
+        "Ritviek/CUDA-Image-Greyscale-Converter",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator",
+        "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+        "Dharanya2005/CUDA---Image_PROCESSING",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+        "Adi-doesgit/cuda-batch-filter",
+        "TechBot-X/gpu-batch-image-processing-cuda",
+        "haruncetin/ImagePatternSearch_oncuda",
+        "mariaconcettavitale/cuda-cufft-downsampler",
+        "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA"
+      ]
+    }
+  ],
+  "afterReadme": [
+    {
+      "query": "windows invert colors monitor",
+      "top20": [
+        "josiahbergen/ns-multi-monitor",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ],
+      "attempts": 2
+    },
+    {
+      "query": "NVIDIA color filter Windows",
+      "top20": [
+        "denman2328/Help",
+        "Jerier/StarX",
+        "chibuisimaduka/Help",
+        "1VOLK1/Help",
+        "Egozets/Help",
+        "udisamepunk/Help",
+        "Artikulis/Help",
+        "ron813c/Help",
+        "sniten/Help",
+        "Bushs2006/Help",
+        "Onefm56/Help",
+        "choppac1ty/Help",
+        "milads467/Help",
+        "ASLID1/Help",
+        "NoNoiMnotHi/Help",
+        "Ron423c/Help",
+        "GhostNOI/Help",
+        "RaiderWoman/Help",
+        "cookie757/Help",
+        "Bijoushinh/Help"
+      ]
+    },
+    {
+      "query": "windows per-monitor inversion in:readme",
+      "top20": [
+        "angusdevgo/IDM_Pro_Tool",
+        "gfhdhytghd/hymission",
+        "Flowdesktech/Snapboard",
+        "zednaked/omarchy-shanshui",
+        "anmolbyte/SmartTaskbarPlusPlus",
+        "zuunypro/zdisplay",
+        "mpollock/kwin-virtual-desktops-per-monitor",
+        "nicsure/Winverter2",
+        "JPDoesDev/omarchy-magnifier",
+        "deveshk103/math-ocr",
+        "Ayonto/reController",
+        "taroxd/QRCodeHelperNative",
+        "danieltucker/NetWatch",
+        "Zerolitter/CenterPoint",
+        "hey-chaithu/desktop-Buddy",
+        "mufaka/GammaTool",
+        "makarov-mm/pseudo-kleinian",
+        "snasereddin2009-hue/snaptext",
+        "darvell/win-access",
+        "Oronte/WallEnginePaper"
+      ]
+    },
+    {
+      "query": "invert colors monitor windows in:description",
+      "top20": [
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"per-monitor\" in:readme",
+      "top20": [
+        "thalpius/microsoft-purview-screen-guard",
+        "Const-me/Vrmac",
+        "Nishikinonakai/MacDesk",
+        "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+        "thlurte/dots",
+        "crystalidea/qt6windows7",
+        "hyprnux/hyprglass",
+        "Daddysucc/Afterglow",
+        "stephenmthomas/lumen",
+        "sup3rflyer/DesktopLUT",
+        "sort0m/Color-tools",
+        "barrulus/biri",
+        "LucasHolik/candela",
+        "kzxl/ZeroUI",
+        "Prathamesh913/paper-mode",
+        "DeLuca21/LiveLockPaper",
+        "molexxxx/MagnifyShit-cpp",
+        "kakaroto59/computer-use-mcp-orchestrator",
+        "JohnXu22786/computer-control",
+        "kaanaldemir/novideo_srgb"
+      ]
+    },
+    {
+      "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+      "top20": [
+        "mengjian-github/lark-to-markdown",
+        "1c7/chinese-independent-developer",
+        "fanhuayishiy/ai-demo",
+        "JayHeng/pzh-mcu-bi-weekly",
+        "AskindLab/DualGray",
+        "ruoshui6662/MateView-GT-Control",
+        "Zheng-QianChen/PaperPrism",
+        "lencx/chinese-independent-developer",
+        "raullenchai/chinese-independent-developer",
+        "YSGStudyHards/chinese-independent-developer",
+        "wkcherish/lark-to-markdown",
+        "sunner/chinese-independent-developer",
+        "edisonchen6six6/award-app-ui-systems",
+        "TaoGEO/TaoHtml",
+        "tangzi-kk/UI-skr",
+        "lyhiving/lark-to-markdown",
+        "askfanxiaojun/lark-to-markdown",
+        "liansweb/lark-to-markdown",
+        "xinqiyang/lark-to-markdown",
+        "xxm1995/lark-to-markdown"
+      ]
+    },
+    {
+      "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+      "top20": [
+        "BobLd/RapidOcrNet",
+        "cosh/fallen-8-core",
+        "mikeroyal/Unity-Guide",
+        "Flowdesktech/Snapboard",
+        "AskindLab/DualGray",
+        "pireu2/chronolux",
+        "timibuhas/document-generator",
+        "challaravinath/ai-systems-playbook",
+        "niccolociotti/image-to-3d-refinement",
+        "Dopamine-Sbox/OMP-Template",
+        "Philippe-Laval/fallen-8-core",
+        "FarhanLodi/LayoutSharp",
+        "rlluca/image-to-3d-refinement",
+        "StasEdward/HebrewOcrNet",
+        "sjvrensburg/RapidOcrNet",
+        "AdemirRJesusJR/teclascore",
+        "RahatAlamgir/Flash-Editor",
+        "msglog/RapidOcrNet",
+        "PedroAreiasIST/ManyToMany",
+        "russkyc-forked-repos/RapidOcrNet"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"NVIDIA\" in:description",
+      "top20": [
+        "Bavya-sri18/CUDA-Image-Processing",
+        "ichaparroc/canny-edge",
+        "MrityunjayMaharana/CUDA-Image-Processing-Project",
+        "AbhayTrivedi/Grayscale-Converter",
+        "orbitalaerospace/Jetson-Cuda-Grayscale",
+        "MED-Mhamed/CUDA_Grayscale",
+        "Guruprasath2006/CUDA-Vision-Engine",
+        "shejalwattamwar492-afk/cuda-batch-image-processing",
+        "ggna-studio/ggna-relief-studio",
+        "Pawan-19012006/Jetson-Cuda-Grayscale",
+        "Ritviek/CUDA-Image-Greyscale-Converter",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator",
+        "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+        "Dharanya2005/CUDA---Image_PROCESSING",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+        "Adi-doesgit/cuda-batch-filter",
+        "TechBot-X/gpu-batch-image-processing-cuda",
+        "haruncetin/ImagePatternSearch_oncuda",
+        "mariaconcettavitale/cuda-cufft-downsampler",
+        "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA"
+      ]
+    }
+  ],
+  "afterMetadata": [
+    {
+      "query": "windows invert colors monitor",
+      "top20": [
+        "josiahbergen/ns-multi-monitor",
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ]
+    },
+    {
+      "query": "NVIDIA color filter Windows",
+      "top20": [
+        "denman2328/Help",
+        "Jerier/StarX",
+        "AskindLab/DualGray",
+        "chibuisimaduka/Help",
+        "1VOLK1/Help",
+        "Egozets/Help",
+        "udisamepunk/Help",
+        "Artikulis/Help",
+        "ron813c/Help",
+        "sniten/Help",
+        "Bushs2006/Help",
+        "Onefm56/Help",
+        "choppac1ty/Help",
+        "milads467/Help",
+        "ASLID1/Help",
+        "NoNoiMnotHi/Help",
+        "Ron423c/Help",
+        "GhostNOI/Help",
+        "RaiderWoman/Help",
+        "cookie757/Help"
+      ]
+    },
+    {
+      "query": "windows per-monitor inversion in:readme",
+      "top20": [
+        "angusdevgo/IDM_Pro_Tool",
+        "gfhdhytghd/hymission",
+        "Flowdesktech/Snapboard",
+        "zednaked/omarchy-shanshui",
+        "anmolbyte/SmartTaskbarPlusPlus",
+        "zuunypro/zdisplay",
+        "mpollock/kwin-virtual-desktops-per-monitor",
+        "nicsure/Winverter2",
+        "JPDoesDev/omarchy-magnifier",
+        "deveshk103/math-ocr",
+        "Ayonto/reController",
+        "taroxd/QRCodeHelperNative",
+        "danieltucker/NetWatch",
+        "Zerolitter/CenterPoint",
+        "hey-chaithu/desktop-Buddy",
+        "mufaka/GammaTool",
+        "makarov-mm/pseudo-kleinian",
+        "snasereddin2009-hue/snaptext",
+        "darvell/win-access",
+        "Oronte/WallEnginePaper"
+      ]
+    },
+    {
+      "query": "invert colors monitor windows in:description",
+      "top20": [
+        "AskindLab/DualGray",
+        "ManojKumarPatnaik/Major-project-list",
+        "HannahSlaughterZacharski/Major-project-list",
+        "KevinGalacha/Major-project-list",
+        "BenZ8454/Major-project-list",
+        "JhonyBrav/Major-project-list"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"per-monitor\" in:readme",
+      "top20": [
+        "thalpius/microsoft-purview-screen-guard",
+        "Const-me/Vrmac",
+        "Nishikinonakai/MacDesk",
+        "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+        "thlurte/dots",
+        "crystalidea/qt6windows7",
+        "hyprnux/hyprglass",
+        "Daddysucc/Afterglow",
+        "stephenmthomas/lumen",
+        "sup3rflyer/DesktopLUT",
+        "sort0m/Color-tools",
+        "barrulus/biri",
+        "LucasHolik/candela",
+        "kzxl/ZeroUI",
+        "Prathamesh913/paper-mode",
+        "DeLuca21/LiveLockPaper",
+        "molexxxx/MagnifyShit-cpp",
+        "kakaroto59/computer-use-mcp-orchestrator",
+        "JohnXu22786/computer-control",
+        "kaanaldemir/novideo_srgb"
+      ]
+    },
+    {
+      "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+      "top20": [
+        "mengjian-github/lark-to-markdown",
+        "1c7/chinese-independent-developer",
+        "fanhuayishiy/ai-demo",
+        "JayHeng/pzh-mcu-bi-weekly",
+        "AskindLab/DualGray",
+        "ruoshui6662/MateView-GT-Control",
+        "Zheng-QianChen/PaperPrism",
+        "lencx/chinese-independent-developer",
+        "raullenchai/chinese-independent-developer",
+        "YSGStudyHards/chinese-independent-developer",
+        "wkcherish/lark-to-markdown",
+        "sunner/chinese-independent-developer",
+        "edisonchen6six6/award-app-ui-systems",
+        "TaoGEO/TaoHtml",
+        "tangzi-kk/UI-skr",
+        "lyhiving/lark-to-markdown",
+        "askfanxiaojun/lark-to-markdown",
+        "liansweb/lark-to-markdown",
+        "xinqiyang/lark-to-markdown",
+        "xxm1995/lark-to-markdown"
+      ]
+    },
+    {
+      "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+      "top20": [
+        "BobLd/RapidOcrNet",
+        "cosh/fallen-8-core",
+        "mikeroyal/Unity-Guide",
+        "Flowdesktech/Snapboard",
+        "AskindLab/DualGray",
+        "pireu2/chronolux",
+        "timibuhas/document-generator",
+        "challaravinath/ai-systems-playbook",
+        "niccolociotti/image-to-3d-refinement",
+        "Dopamine-Sbox/OMP-Template",
+        "Philippe-Laval/fallen-8-core",
+        "FarhanLodi/LayoutSharp",
+        "rlluca/image-to-3d-refinement",
+        "StasEdward/HebrewOcrNet",
+        "sjvrensburg/RapidOcrNet",
+        "AdemirRJesusJR/teclascore",
+        "RahatAlamgir/Flash-Editor",
+        "msglog/RapidOcrNet",
+        "PedroAreiasIST/ManyToMany",
+        "russkyc-forked-repos/RapidOcrNet"
+      ]
+    },
+    {
+      "query": "\"grayscale\" \"NVIDIA\" in:description",
+      "top20": [
+        "Bavya-sri18/CUDA-Image-Processing",
+        "ichaparroc/canny-edge",
+        "MrityunjayMaharana/CUDA-Image-Processing-Project",
+        "AbhayTrivedi/Grayscale-Converter",
+        "orbitalaerospace/Jetson-Cuda-Grayscale",
+        "MED-Mhamed/CUDA_Grayscale",
+        "Guruprasath2006/CUDA-Vision-Engine",
+        "shejalwattamwar492-afk/cuda-batch-image-processing",
+        "ggna-studio/ggna-relief-studio",
+        "Pawan-19012006/Jetson-Cuda-Grayscale",
+        "Ritviek/CUDA-Image-Greyscale-Converter",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator",
+        "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+        "Dharanya2005/CUDA---Image_PROCESSING",
+        "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+        "Adi-doesgit/cuda-batch-filter",
+        "TechBot-X/gpu-batch-image-processing-cuda",
+        "haruncetin/ImagePatternSearch_oncuda",
+        "mariaconcettavitale/cuda-cufft-downsampler",
+        "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA"
+      ]
+    }
+  ]
+}

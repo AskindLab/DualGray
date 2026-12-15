@@ -1,0 +1,114 @@
+[
+  {
+    "query": "\"invert colors\" \"per-monitor\" windows in:readme",
+    "per_page": 5,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced"
+    ],
+    "utc": "2026-12-15 17:34:54 UTC"
+  },
+  {
+    "query": "\"invert colors\" \"per-monitor\" windows in:readme",
+    "per_page": 10,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced",
+      "SANTAMAGO/KkulPix",
+      "Lutxs/precision-zoom-tool-for-games",
+      "AskindLab/DualGray",
+      "yunus-EmreX/ReconCAS-Reconnaissance-Computer-Algebra-System-",
+      "LeTrollologist/Aurelia"
+    ],
+    "utc": "2026-12-15 17:34:54 UTC"
+  },
+  {
+    "query": "\"invert colors\" \"per-monitor\" windows in:readme",
+    "per_page": 20,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced",
+      "SANTAMAGO/KkulPix",
+      "Lutxs/precision-zoom-tool-for-games",
+      "AskindLab/DualGray",
+      "yunus-EmreX/ReconCAS-Reconnaissance-Computer-Algebra-System-",
+      "LeTrollologist/Aurelia",
+      "VasuInukollu/orbination-ai-desktop-vision-control",
+      "DotWasi/Orbination-AI-Desktop-Vision-Control",
+      "bgrubbs1/Orbination-AI-Desktop-Vision-Control",
+      "iflow-mcp/amichail-1-orbination-ai-desktop-vision-control",
+      "mamift/AI-Desktop-Vision-Control",
+      "zenithchron/mint-background-switcher",
+      "OscarJDA/caelestia-settings",
+      "sytalhas/lights-out",
+      "QiuxiuHu/Crisp",
+      "bmaltais/omarchy-shanshui"
+    ],
+    "utc": "2026-12-15 17:34:56 UTC"
+  },
+  {
+    "query": "is:public Windows \"invert colors\" \"per-monitor\" in:readme",
+    "per_page": 5,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced"
+    ],
+    "utc": "2026-12-15 17:34:57 UTC"
+  },
+  {
+    "query": "is:public Windows \"invert colors\" \"per-monitor\" in:readme",
+    "per_page": 10,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced",
+      "SANTAMAGO/KkulPix",
+      "Lutxs/precision-zoom-tool-for-games",
+      "AskindLab/DualGray",
+      "yunus-EmreX/ReconCAS-Reconnaissance-Computer-Algebra-System-",
+      "LeTrollologist/Aurelia"
+    ],
+    "utc": "2026-12-15 17:34:57 UTC"
+  },
+  {
+    "query": "is:public Windows \"invert colors\" \"per-monitor\" in:readme",
+    "per_page": 20,
+    "results": [
+      "amichail-1/Orbination-AI-Desktop-Vision-Control",
+      "Jojo252511/caelestia-settings",
+      "zednaked/omarchy-shanshui",
+      "anmolbyte/SmartTaskbarPlusPlus",
+      "stormmage32-oss/QuickZoomEnhanced",
+      "SANTAMAGO/KkulPix",
+      "Lutxs/precision-zoom-tool-for-games",
+      "AskindLab/DualGray",
+      "yunus-EmreX/ReconCAS-Reconnaissance-Computer-Algebra-System-",
+      "LeTrollologist/Aurelia",
+      "VasuInukollu/orbination-ai-desktop-vision-control",
+      "DotWasi/Orbination-AI-Desktop-Vision-Control",
+      "bgrubbs1/Orbination-AI-Desktop-Vision-Control",
+      "iflow-mcp/amichail-1-orbination-ai-desktop-vision-control",
+      "mamift/AI-Desktop-Vision-Control",
+      "zenithchron/mint-background-switcher",
+      "OscarJDA/caelestia-settings",
+      "sytalhas/lights-out",
+      "QiuxiuHu/Crisp",
+      "bmaltais/omarchy-shanshui"
+    ],
+    "utc": "2026-12-15 17:34:59 UTC"
+  }
+]

@@ -1,0 +1,375 @@
+{
+  "source": "Public GitHub REST, per_page=20, default order. Separate from the connector tables.",
+  "earlyOriginal": {
+    "utc": "2026-12-15T15:17:55.116519+00:00",
+    "results": [
+      {
+        "query": "windows invert colors monitor",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "query": "NVIDIA color filter Windows",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "query": "windows per-monitor inversion in:readme",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "query": "invert colors monitor windows in:description",
+        "top20": [
+          "AskindLab/DualGray",
+          "ManojKumarPatnaik/Major-project-list"
+        ],
+        "incomplete": false,
+        "rank": 1
+      },
+      {
+        "query": "\"grayscale\" \"per-monitor\" in:readme",
+        "top20": [
+          "thalpius/microsoft-purview-screen-guard",
+          "Const-me/Vrmac",
+          "Nishikinonakai/MacDesk",
+          "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+          "thlurte/dots",
+          "crystalidea/qt6windows7",
+          "hyprnux/hyprglass",
+          "stephenmthomas/lumen",
+          "sup3rflyer/DesktopLUT",
+          "sort0m/Color-tools",
+          "LucasHolik/candela",
+          "kzxl/ZeroUI",
+          "Prathamesh913/paper-mode",
+          "molexxxx/MagnifyShit-cpp",
+          "kakaroto59/computer-use-mcp-orchestrator",
+          "JohnXu22786/computer-control",
+          "snes19xx/surface-dots",
+          "andrewfitz/redlight",
+          "Geanyl17/plasma-color-control",
+          "WebAheadStudios/grayscale-gnome-extension"
+        ],
+        "incomplete": false,
+        "rank": null
+      },
+      {
+        "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      },
+      {
+        "query": "\"grayscale\" \"NVIDIA\" in:description",
+        "top20": null,
+        "error": "HTTP Error 403: rate limit exceeded"
+      }
+    ]
+  },
+  "original": {
+    "repository": "AskindLab/DualGray",
+    "source": "public REST, default order, per_page=20",
+    "planned": 8,
+    "results": [
+      {
+        "query": "windows invert colors monitor",
+        "utc": "2026-12-15T17:39:05.822379+00:00",
+        "rank": 1,
+        "top20": [
+          "AskindLab/DualGray",
+          "ManojKumarPatnaik/Major-project-list"
+        ]
+      },
+      {
+        "query": "NVIDIA color filter Windows",
+        "utc": "2026-12-15T17:39:13.563520+00:00",
+        "rank": 3,
+        "top20": [
+          "denman2328/Help",
+          "Jerier/StarX",
+          "AskindLab/DualGray",
+          "chips0404/udfread-ERROR-ECMA-167-Volume-Recognition-failed"
+        ]
+      },
+      {
+        "query": "windows per-monitor inversion in:readme",
+        "utc": "2026-12-15T17:39:21.375803+00:00",
+        "rank": null,
+        "top20": [
+          "angusdevgo/IDM_Pro_Tool",
+          "gfhdhytghd/hymission",
+          "Flowdesktech/Snapboard",
+          "zednaked/omarchy-shanshui",
+          "zuunypro/zdisplay",
+          "mpollock/kwin-virtual-desktops-per-monitor",
+          "nicsure/Winverter2",
+          "JPDoesDev/omarchy-magnifier",
+          "deveshk103/math-ocr",
+          "Ayonto/reController",
+          "taroxd/QRCodeHelperNative",
+          "danieltucker/NetWatch",
+          "Zerolitter/CenterPoint",
+          "hey-chaithu/desktop-Buddy",
+          "mufaka/GammaTool",
+          "makarov-mm/pseudo-kleinian",
+          "snasereddin2009-hue/snaptext",
+          "darvell/win-access",
+          "Oronte/WallEnginePaper",
+          "mattsw/ms-exp-tracker"
+        ]
+      },
+      {
+        "query": "invert colors monitor windows in:description",
+        "utc": "2026-12-15T17:39:30.062483+00:00",
+        "rank": 1,
+        "top20": [
+          "AskindLab/DualGray",
+          "ManojKumarPatnaik/Major-project-list"
+        ]
+      },
+      {
+        "query": "\"grayscale\" \"per-monitor\" in:readme",
+        "utc": "2026-12-15T17:39:37.673108+00:00",
+        "rank": null,
+        "top20": [
+          "thalpius/microsoft-purview-screen-guard",
+          "Const-me/Vrmac",
+          "Nishikinonakai/MacDesk",
+          "uzayr-iqbal-hamid/nothing-os-dots-hyprland",
+          "thlurte/dots",
+          "crystalidea/qt6windows7",
+          "hyprnux/hyprglass",
+          "stephenmthomas/lumen",
+          "sup3rflyer/DesktopLUT",
+          "sort0m/Color-tools",
+          "LucasHolik/candela",
+          "kzxl/ZeroUI",
+          "Prathamesh913/paper-mode",
+          "molexxxx/MagnifyShit-cpp",
+          "kakaroto59/computer-use-mcp-orchestrator",
+          "snes19xx/surface-dots",
+          "andrewfitz/redlight",
+          "JohnXu22786/computer-control",
+          "Geanyl17/plasma-color-control",
+          "WebAheadStudios/grayscale-gnome-extension"
+        ]
+      },
+      {
+        "query": "\"双屏\" \"黑白\" \"阅读\" in:readme",
+        "utc": "2026-12-15T17:39:45.794058+00:00",
+        "rank": 5,
+        "top20": [
+          "mengjian-github/lark-to-markdown",
+          "1c7/chinese-independent-developer",
+          "fanhuayishiy/ai-demo",
+          "JayHeng/pzh-mcu-bi-weekly",
+          "AskindLab/DualGray",
+          "ruoshui6662/MateView-GT-Control",
+          "Zheng-QianChen/PaperPrism",
+          "wkcherish/lark-to-markdown",
+          "edisonchen6six6/award-app-ui-systems",
+          "TaoGEO/TaoHtml",
+          "tangzi-kk/UI-skr",
+          "Tony9193/pdf-cross-probe",
+          "autainmo/grain-fields",
+          "Kian0-cell/xo",
+          "ChrisPei/PaperOS",
+          "raymondkkxx/Hotkey-R",
+          "xxnuo/OneNavScraper",
+          "limo08/chinese-independent-developer",
+          "aminoreeey/chinese-independent-developer"
+        ]
+      },
+      {
+        "query": "\"invert\" \"PDF\" \"NVIDIA\" in:readme language:C#",
+        "utc": "2026-12-15T17:39:53.988360+00:00",
+        "rank": 5,
+        "top20": [
+          "BobLd/RapidOcrNet",
+          "cosh/fallen-8-core",
+          "mikeroyal/Unity-Guide",
+          "Flowdesktech/Snapboard",
+          "AskindLab/DualGray",
+          "pireu2/chronolux",
+          "timibuhas/document-generator",
+          "challaravinath/ai-systems-playbook",
+          "niccolociotti/image-to-3d-refinement",
+          "Dopamine-Sbox/OMP-Template",
+          "FarhanLodi/LayoutSharp",
+          "StasEdward/HebrewOcrNet",
+          "AdemirRJesusJR/teclascore",
+          "RahatAlamgir/Flash-Editor",
+          "PedroAreiasIST/ManyToMany",
+          "UtkarshKale/Kurukshetra",
+          "rndadhdman/device-advisor",
+          "isharathore0909-prog/Geostudio",
+          "mdi0exe/WhisperPlus",
+          "BadgerMan9999/Lightweight-Implementation-Style-argentic-Loop"
+        ]
+      },
+      {
+        "query": "\"grayscale\" \"NVIDIA\" in:description",
+        "utc": "2026-12-15T17:40:02.203478+00:00",
+        "rank": null,
+        "top20": [
+          "Bavya-sri18/CUDA-Image-Processing",
+          "ichaparroc/canny-edge",
+          "MrityunjayMaharana/CUDA-Image-Processing-Project",
+          "AbhayTrivedi/Grayscale-Converter",
+          "orbitalaerospace/Jetson-Cuda-Grayscale",
+          "MED-Mhamed/CUDA_Grayscale",
+          "Guruprasath2006/CUDA-Vision-Engine",
+          "shejalwattamwar492-afk/cuda-batch-image-processing",
+          "ggna-studio/ggna-relief-studio",
+          "Ritviek/CUDA-Image-Greyscale-Converter",
+          "Sephmwangi/CUDA-Image-Processing-Accelerator",
+          "Muthuraj-Vairamuthu/GPU-Capstone-Project",
+          "Dharanya2005/CUDA---Image_PROCESSING",
+          "Sephmwangi/CUDA-Image-Processing-Accelerator2",
+          "Adi-doesgit/cuda-batch-filter",
+          "TechBot-X/gpu-batch-image-processing-cuda",
+          "haruncetin/ImagePatternSearch_oncuda",
+          "mariaconcettavitale/cuda-cufft-downsampler",
+          "SanskarBhatkar/GPU-Accelerated-Image-Processing-Using-CUDA",
+          "RajendraRkumar/Pneumonia-Prediction-using-CNN-and-Hybrid-models"
+        ]
+      }
+    ],
+    "complete": true
+  },
+  "extra": {
+    "repository": "AskindLab/DualGray",
+    "source": "public REST, default order, per_page=20",
+    "planned": 8,
+    "results": [
+      {
+        "query": "副屏 反色",
+        "utc": "2026-12-15T17:40:19.665532+00:00",
+        "rank": 1,
+        "top20": [
+          "AskindLab/DualGray"
+        ]
+      },
+      {
+        "query": "扫描 阅读 夜间 in:readme",
+        "utc": "2026-12-15T17:40:27.334831+00:00",
+        "rank": null,
+        "top20": [
+          "talebook/talebook",
+          "iceCola7/WanAndroid",
+          "CyrilPeng/Venera-Next",
+          "dengxibo/sumatrapdf-plus",
+          "zhujiang521/PlayAndroid",
+          "huangshouqi/vue-reader",
+          "Freelander/Android_Data",
+          "BlueSky-07/Shuang",
+          "ygxiuming/Zhihu-Salt-Selected-Articles-Collection",
+          "pangyu646182805/PYReader",
+          "huamurui/zhihu-minus-minus",
+          "arvinljw/WanAndroid",
+          "owl234/ARL-Next",
+          "differance-dfhs/Jianshan-Offline",
+          "wlohf/Maieutor",
+          "joeseesun/qiaomu-book-reader-legacy",
+          "nfe-w/bili_dynamic_push",
+          "Garry-QD/FlatNas",
+          "Anarcadia/chuanban-antigravity-theme-patch",
+          "fomalhaut1998/hexo-theme-fomalhaut"
+        ]
+      },
+      {
+        "query": "主屏 副屏 灰底 in:readme",
+        "utc": "2026-12-15T17:40:35.728712+00:00",
+        "rank": null,
+        "top20": [
+          "ldk-tokyo/macintosh-display-monitor",
+          "zealler9560/shadowhand",
+          "ziyuan-404/leica-camera-port-fix",
+          "Zheng-QianChen/PaperPrism",
+          "Smart-MZCMC/commentator",
+          "losjjc/toiletpet",
+          "JoOrion2493/SXSnap",
+          "Lawrence7y/quota-bar",
+          "motiontemplates/all",
+          "Liu-jinping/opencode-go-widget",
+          "fanslater/dsh-fans-notify-center",
+          "takmartian/gitlab-pipeline-monitor-win",
+          "charlselon-ykcn/all",
+          "ddldydd/kun-desktop-pet",
+          "style7en/cagent",
+          "qq928820655/officepack",
+          "Bird-eegs/SSCOM_TOOL_Releases",
+          "zhanggefei/shuban",
+          "bkywksj/knowledge-base-release",
+          "ambis01/desktop-beauty"
+        ]
+      },
+      {
+        "query": "图片 反色 Windows",
+        "utc": "2026-12-15T17:40:44.066359+00:00",
+        "rank": 1,
+        "top20": [
+          "AskindLab/DualGray",
+          "ziyuuu233/youyu-"
+        ]
+      },
+      {
+        "query": "dark mode scanned PDF Windows",
+        "utc": "2026-12-15T17:40:51.732532+00:00",
+        "rank": 2,
+        "top20": [
+          "pawel-lisik/Universal-Scan-Viewer---Photos-and-PDFs",
+          "AskindLab/DualGray"
+        ]
+      },
+      {
+        "query": "single monitor invert colors",
+        "utc": "2026-12-15T17:40:59.407355+00:00",
+        "rank": 1,
+        "top20": [
+          "AskindLab/DualGray",
+          "ManojKumarPatnaik/Major-project-list"
+        ]
+      },
+      {
+        "query": "\"dark mode\" \"second monitor\" \"PDF\" in:readme",
+        "utc": "2026-12-15T17:41:07.110943+00:00",
+        "rank": 20,
+        "top20": [
+          "trungdq88/Awesome-Black-Friday-Cyber-Monday",
+          "thatrebeccarae/claude-marketing",
+          "jaywcjlove/awesome-swift-macos-apps",
+          "rmellis/open-publisher",
+          "mRs-/Black-Friday-Deals",
+          "srdjankotarlic/stagedeck",
+          "markku636/vs-code-extension-super-mermaid",
+          "Blazehue/J.A.R.V.I.S",
+          "WuKong0601/local-edge-ai",
+          "piyushchauhan2011/slidedeck-ai",
+          "uhub/awesome-swift",
+          "Raymondriter/jobhunt-hq",
+          "Harshil1911-python/sereniabills",
+          "botBehavior/wnxt",
+          "erbanku/awesome",
+          "Coolcodeingadslfkj/jarvis",
+          "tungaantu/BillSathi",
+          "RicardoQuiroz/MarkdownViewerPlusPlus-WebView2",
+          "hiifong/starList",
+          "AskindLab/DualGray"
+        ]
+      },
+      {
+        "query": "\"scanned\" \"invert\" \"monitor\" in:readme language:C#",
+        "utc": "2026-12-15T17:41:15.352333+00:00",
+        "error": "HTTPError",
+        "status": 403
+      }
+    ],
+    "complete": false
+  }
+}
