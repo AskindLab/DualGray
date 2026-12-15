@@ -1,0 +1,6 @@
+*.exe
+*.zip
+*.log
+DISPLAY*.txt
+strength.txt
+__pycache__/

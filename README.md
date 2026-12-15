@@ -6,6 +6,32 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 
 [下载 Windows x64 版](https://github.com/AskindLab/DualGray/releases/latest) · 适用于 NVIDIA 显卡 · **Ctrl + Alt + 1** 打开面板
 
+## 跨软件阅读与自动化 · Windows x64 / NVIDIA
+
+**DualGray is a per-monitor grayscale and color inversion tool for Windows.** Read scanned PDF pages and images on a second monitor with a dark gray background and light gray text. Keep the primary screen in color. Invert colors and soften contrast across desktop apps, even without a built-in dark mode. Manual control only. No OCR, file conversion or cloud service.
+
+[English guide](docs/EN.md) · [命令行与错误处理](docs/CLI.md) · [设计决策](docs/Design.md) · [代理协作说明](AGENTS.md)
+
+| 你想做什么 | 适用范围 |
+| --- | --- |
+| 主屏看彩色图纸，副屏读白底扫描件 | 只在副屏开启黑白、反色和柔和。主屏保留原设置 |
+| 换一个阅读器或查看截图 | 滤镜作用于整块显示器。同屏的其他窗口也会改变 |
+| 只修改一个窗口、自动感光或导出反色 PDF | 不支持。原文件保持不变 |
+| 只有核显、AMD 显卡或屏幕由非 NVIDIA GPU 驱动 | 不适合当前版本。即使电脑有 NVIDIA 独显也请先检查屏幕连接 |
+
+**v1.1 命令行**　先启动同目录的 DualGray.exe。下面的 PowerShell 示例只改变副屏，退出阅读时恢复副屏之前的模式。若要保留阅读模式，先不执行最后一行。
+
+~~~powershell
+$state = .\DualGrayCtl.exe diagnose --json | ConvertFrom-Json
+$screen = $state.displays | Where-Object display -eq 'secondary'
+if (!$state.ok -or !$screen.mode -or $screen.error) { throw 'Check display support' }
+$previous = $screen.mode
+.\DualGrayCtl.exe set --display secondary --mode reading
+.\DualGrayCtl.exe status
+# 阅读结束后再运行
+.\DualGrayCtl.exe set --display secondary --mode $previous
+~~~
+
 ## 实际效果
 
 ### 长篇阅读 · PDF 正文
@@ -42,7 +68,7 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 以上是 Windows 桌面实测截图。示例使用原创 PDF 渲染页和 PNG 笔记，展示的是屏幕滤镜效果。显卡端的数字振动通常不会写入截图，因此使用黑白素材演示。
 ## 快速使用
 
-1. 从 [Releases](https://github.com/AskindLab/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。
+1. 从 [Releases](https://github.com/AskindLab/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。升级前请从旧版托盘菜单恢复彩色并退出，保留原有设置文件。
 2. 按快捷键或左击托盘图标，分别选择主屏和副屏的滤镜。再次按快捷键或按 Esc 收起。
 3. 选择「全部还原」关闭所有效果。要退出，右击托盘图标，选择「恢复彩色并退出」。
 
@@ -70,5 +96,6 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 开发时参考了 [NVidiaHotkeys](https://github.com/KovaaK/NVidiaHotkeys) 和 [NvidiaColorProfiles](https://github.com/ProfeLvL99/NvidiaColorProfiles) 的功能与 NVAPI 调用方式。项目为独立实现，未附带 NVIDIA 驱动或第三方程序。
 
 [MIT License](LICENSE)
+
 
 

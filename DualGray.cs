@@ -7,6 +7,7 @@ using System.Linq;
 using System.IO;
 using System.Threading;
 class Gray : NativeWindow {
+ [DefaultDllImportSearchPaths(DllImportSearchPath.System32)]
  [DllImport("nvapi64.dll",CallingConvention=CallingConvention.Cdecl)] static extern IntPtr nvapi_QueryInterface(uint id);
  [UnmanagedFunctionPointer(CallingConvention.Cdecl)] delegate int Init();
  [UnmanagedFunctionPointer(CallingConvention.Cdecl)] delegate int Lookup(string s,out IntPtr h);
@@ -28,6 +29,7 @@ class Gray : NativeWindow {
    if(a[2]!=0 || a[3]!=100)throw new Exception("不支持此屏幕的色彩范围");
    path=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,Path.GetFileName(s.DeviceName)+".txt");
   }
+  public int Level {get{return a[1];}}
   public bool IsGray { get{return a[1]==0;} }
   public void Set(bool gray){
    if(gray==IsGray)return;
@@ -230,7 +232,46 @@ class Gray : NativeWindow {
    foreach(var s in Screen.AllScreens)if(new Display(s).IsGray)SetFilter(s,true,true);
   }
  }
+ // Same-session RPC. Only integer commands and replies cross the window boundary.
+ // 0: readiness, 1: read mode, 2..7: set mode, 8: initialize magnification.
+ // Targets: 0 primary, 1 unique secondary. Error codes are negative.
+ int Request(int op,int target){
+  if(op==0)return 0x110000|(registered?256:0)|Math.Min(Screen.AllScreens.Length,255);
+  if(op==8){
+   if(!magReady)magReady=MagInitialize();
+   return magReady?1:-4;
+  }
+  if(op<1||op>7||target<0||target>1)return -1;
+  var screens=Screen.AllScreens.Where(x=>x.Primary==(target==0)).ToArray();
+  if(screens.Length!=1)return -2;
+  var s=screens[0];
+  Display d;
+  try{d=new Display(s);}catch{return -3;}
+  Filter layer;
+  layers.TryGetValue(s.DeviceName,out layer);
+  bool inv=layer!=null&&layer.Inverted, soft=layer!=null&&layer.Soft;
+  int mode=inv?(soft?5:3):(d.IsGray?(soft?4:2):(soft?1:0));
+  if(op==1)return 1+mode+(depth<<8)+(d.Level<<16);
+  int desired=op-2;
+  if(mode!=desired){
+   bool wasGray=d.IsGray;
+   try{
+    d.Set(desired>=2);
+    SetFilter(s,desired==3||desired==5,desired==1||desired>=4);
+   }catch{
+    try{new Display(s).Set(wasGray);SetFilter(s,inv,soft);}catch{return -6;}
+    return -5;
+   }
+   if(panel!=null&&!panel.IsDisposed)panel.Close();
+  }
+  return Request(1,target);
+ }
+
  protected override void WndProc(ref Message m){
+  if(m.Msg==0x8051){
+   try{m.Result=(IntPtr)Request(m.WParam.ToInt32(),m.LParam.ToInt32());}catch{m.Result=(IntPtr)(-7);}
+   return;
+  }
   if(m.Msg==0x312&&m.WParam.ToInt32()==101)Show();
   else if(m.Msg==0x7e){ClearAll();base.WndProc(ref m);}
   else if(m.Msg==0x8050)Show();
