@@ -4,7 +4,7 @@
 
 DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再打开图片，阅读效果会一直保留。即使软件没有深色模式，或文字已经印在图片里，也能直接调整显示效果，无需识别文字或修改原文件。
 
-[下载 Windows x64 版](https://github.com/jclapton43-crypto/DualGray/releases/latest) · 适用于 NVIDIA 显卡 · **Ctrl + Alt + 1** 打开面板
+[下载 Windows x64 版](https://github.com/AskindLab/DualGray/releases/latest) · 适用于 NVIDIA 显卡 · **Ctrl + Alt + 1** 打开面板
 
 ## 实际效果
 
@@ -42,7 +42,7 @@ DualGray 把滤镜应用到整块屏幕。从 PDF 阅读器切到浏览器，再
 以上是 Windows 桌面实测截图。示例使用原创 PDF 渲染页和 PNG 笔记，展示的是屏幕滤镜效果。显卡端的数字振动通常不会写入截图，因此使用黑白素材演示。
 ## 快速使用
 
-1. 从 [Releases](https://github.com/jclapton43-crypto/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。
+1. 从 [Releases](https://github.com/AskindLab/DualGray/releases/latest) 下载 DualGray-win-x64.zip，解压到当前用户可写的独立目录，运行 DualGray.exe。程序未签名。
 2. 按快捷键或左击托盘图标，分别选择主屏和副屏的滤镜。再次按快捷键或按 Esc 收起。
 3. 选择「全部还原」关闭所有效果。要退出，右击托盘图标，选择「恢复彩色并退出」。
 
