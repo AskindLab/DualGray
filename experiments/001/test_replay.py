@@ -56,5 +56,52 @@ class AuditTests(unittest.TestCase):
             replay.audit(base, replay.read("followup.json"))
 
 
+    def test_errors_are_missing_and_empty_is_a_miss(self):
+        self.assertEqual(replay.rank_label({"top20": None, "error": "timeout"}), "?")
+        self.assertEqual(replay.rank_label({"top20": []}), "-")
+        self.assertEqual(replay.rank_label({"top20": [replay.TARGET], "incomplete": True}), "?")
+
+    def test_history(self):
+        log = replay.read("stability.json")
+        followup = replay.read("followup.json")
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            replay.stability(followup, log)
+            replay.rest_report(followup, replay.read("rest.json"))
+        self.assertIn("1h\textra7\t50\t24", out.getvalue())
+        self.assertIn("17h24\tC\t10\t10", out.getvalue())
+        self.assertIn("retry\t-", out.getvalue())
+        self.assertIn("24h\tC\t10\t10", out.getvalue())
+        self.assertIn("24h\tD\t25\t2", out.getvalue())
+        self.assertIn("24h\textra7\t50\t23", out.getvalue())
+        self.assertIn("extra\thits@5\t4/8\t5/8\t5/8", out.getvalue())
+
+    def test_incomplete_observation_excluded_from_denominator(self):
+        log = replay.read("stability.json")
+        log["observations"][0]["rows"][0]["error"] = "unavailable"
+        out = io.StringIO()
+        with contextlib.redirect_stdout(out):
+            replay.stability(replay.read("followup.json"), log)
+        self.assertIn("original\thits@20\t5/8\t4/7", out.getvalue())
+
+    def test_history_order_and_queries(self):
+        for change in ["timestamp", "query", "limit"]:
+            log = replay.read("stability.json")
+            last = log["observations"][-1]
+            if change == "timestamp":
+                last["started_utc"] = log["observations"][0]["started_utc"]
+            if change == "query":
+                last["rows"][0]["query"] = "different"
+            if change == "limit":
+                last["probes"][0]["per_page"] += 1
+            with self.assertRaises(ValueError), contextlib.redirect_stdout(io.StringIO()):
+                replay.stability(replay.read("followup.json"), log)
+
+    def test_retry_is_not_substituted_for_original(self):
+        log = replay.read("rest.json")
+        log["retry"]["results"][0]["query"] = "other"
+        with self.assertRaises(ValueError), contextlib.redirect_stdout(io.StringIO()):
+            replay.rest_report(replay.read("followup.json"), log)
+
 if __name__ == "__main__":
     unittest.main()

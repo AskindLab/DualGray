@@ -371,5 +371,40 @@
       }
     ],
     "complete": false
+  },
+  "retry": {
+    "repository": "AskindLab/DualGray",
+    "source": "public REST, default order, per_page=20",
+    "planned": 1,
+    "results": [
+      {
+        "query": "\"scanned\" \"invert\" \"monitor\" in:readme language:C#",
+        "utc": "2026-12-15T17:42:55.584132+00:00",
+        "rank": null,
+        "top20": [
+          "emoacht/Monitorian",
+          "shinyorg/shiny",
+          "rygel/AIUsageTracker",
+          "angusdevgo/IDM_Pro_Tool",
+          "thekiwicoder0/UnityBehaviourTreeEditor",
+          "pkuehnel/TeslaSolarCharger",
+          "amichail-1/Orbination-AI-Desktop-Vision-Control",
+          "Shaosil/LethalCompanyMods-GeneralImprovements",
+          "Pronwan/rustplus-desktop",
+          "bestekarx/Maui.Bluetooth.Utils",
+          "thangchung/awesome-dotnet-core",
+          "Flowdesktech/Snapboard",
+          "Jabelius/OpenG27",
+          "onlytrisdev/chrome-enable-mv2",
+          "EntglDb/BLite",
+          "indxSearch/Indx",
+          "Azure/CosmosDBShell",
+          "Maxofpower/FeatureFusion",
+          "6x-u/snapVault",
+          "cobhc95/TabForge"
+        ]
+      }
+    ],
+    "complete": true
   }
 }

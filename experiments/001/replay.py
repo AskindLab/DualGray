@@ -20,7 +20,7 @@ def read(name):
 def rank(results, limit):
     if not isinstance(results, list) or len(results) > limit:
         raise ValueError("missing or oversized result list")
-    if any(not isinstance(s, str) or s.count("/") != 1 for s in results):
+    if any(not isinstance(s, str) or s.count("/") != 1 or not all(s.split("/")) for s in results):
         raise ValueError("expected owner/repo")
     names = [s.casefold() for s in results]
     if len(names) != len(set(names)):
@@ -79,6 +79,70 @@ def audit(base, later):
         print("identical lists excluding target", first, second, same, "/ 8")
 
 
+def rank_label(row, key="top20", limit=20):
+    if row.get("error") or row.get("incomplete") or row.get(key) is None:
+        return "?"
+    return rank(row[key], limit) or "-"
+
+
+def stability(later, log):
+    base = later["afterEnglish"] + later["extraAfter"]
+    if log["repository"] != TARGET:
+        raise ValueError("wrong repository")
+    checks = log["observations"]
+    if not checks or len(set(c["label"] for c in checks)) != len(checks):
+        raise ValueError("missing or duplicate checkpoint")
+    print("\nTime series, connector order")
+    print("query", "before log", *(c["label"] for c in checks), sep="\t")
+    series = [base]
+    previous = None
+    probe_spec = [(r["name"], r["query"], r["per_page"]) for r in checks[0]["probes"]]
+    for sample in checks:
+        probes = sample["probes"]
+        if [(r["name"], r["query"], r["per_page"]) for r in probes] != probe_spec:
+            raise ValueError("probe or page size changed")
+        stamps = [sample["started_utc"]] + [r["utc"] for r in sample["rows"] + probes]
+        times = [datetime.strptime(t, "%Y-%m-%d %H:%M:%S UTC") for t in stamps]
+        if times != sorted(times) or (previous and times[0] <= previous):
+            raise ValueError("observations out of order")
+        previous = times[-1]
+        rows = sample["rows"]
+        if [r["query"] for r in rows] != [r["query"] for r in base]:
+            raise ValueError("unaligned checkpoint")
+        series.append(rows)
+    for column in zip(*series):
+        print(column[0]["query"], *(rank_label(r) for r in column), sep="\t")
+    for i, name in [(0, "original"), (8, "extra")]:
+        for k in [5, 20]:
+            fractions = []
+            for rows in series:
+                valid = [rank_label(r) for r in rows[i:i+8] if rank_label(r) != "?"]
+                hits = sum(isinstance(n, int) and n <= k for n in valid)
+                fractions.append(f"{hits}/{len(valid)}")
+            print(name, f"hits@{k}", *fractions, sep="\t")
+    print("Additional probes, outside the fixed tables")
+    for check in checks:
+        for probe in check["probes"]:
+            value = rank_label(probe, "results", probe["per_page"])
+            print(check["label"], probe["name"], probe["per_page"], value, sep="\t")
+
+
+def rest_report(later, log):
+    print("\nAnonymous REST, reported separately")
+    for phase in ("earlyOriginal", "original", "extra", "retry"):
+        rows = log[phase]["results"]
+        expected = later["afterEnglish"] if phase in ("earlyOriginal", "original") else later["extraAfter"]
+        if phase == "retry":
+            expected = [r for r in log["extra"]["results"] if rank_label(r) == "?"]
+        if [r["query"] for r in rows] != [r["query"] for r in expected]:
+            raise ValueError("REST query mismatch")
+        labels = [rank_label(row) for row in rows]
+        for row, label in zip(rows, labels):
+            if label != "?" and row["rank"] != (None if label == "-" else label):
+                raise ValueError("REST rank mismatch")
+        print(phase, *labels, sep="\t")
+
+
 def get_results(query):
     url = "https://api.github.com/search/repositories?" + urlencode({"q": query, "per_page": 20})
     req = Request(url, headers={"Accept": "application/vnd.github+json",
@@ -121,6 +185,8 @@ if __name__ == "__main__":
     base, later = read("searches.json"), read("followup.json")
     if not args.live:
         audit(base, later)
+        stability(later, read("stability.json"))
+        rest_report(later, read("rest.json"))
     else:
         snapshot = collect(base["before"] if args.live == "original" else later["extraBefore"])
         print(json.dumps(snapshot, indent=2, ensure_ascii=True))
